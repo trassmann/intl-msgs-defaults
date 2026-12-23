@@ -29,7 +29,7 @@
     "prettier": "^2.2.1"
   },
   "devDependencies": {
-    "@babel/cli": "^7.13.10",
+    "@babel/cli": "^8.1.8",
     "@babel/core": "^7.13.10",
     "@babel/preset-env": "^7.13.12"
   },
